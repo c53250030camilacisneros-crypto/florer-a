@@ -1,0 +1,37 @@
+AMOR FLORAL - PROYECTO COMPLETO STEAM III
+
+CONTENIDO:
+- index.html: página de inicio, carrusel y productos.
+- nosotros.html: información sobre la empresa.
+- mision.html: misión.
+- vision.html: visión.
+- contacto.html: formulario de contacto conectado a FormSubmit.
+- style.css: diseño compartido por todas las páginas.
+- script.js: carrusel automático.
+
+INSTALACIÓN:
+1. Descarga y descomprime este ZIP.
+2. Abre en Visual Studio Code la carpeta que contiene TODOS estos archivos.
+3. Si ya tienes una carpeta de proyecto, haz una copia de seguridad y copia los archivos
+   de esta carpeta a la tuya, reemplazando index.html, style.css y script.js.
+4. Comprueba que los siete archivos estén juntos en la misma carpeta.
+5. Abre index.html en el navegador.
+6. Prueba cada opción del menú.
+
+NOTAS:
+- Los enlaces del menú ya apuntan a los archivos incluidos.
+- Las imágenes se cargan desde internet y necesitan conexión.
+- Los precios del catálogo son ejemplos y puedes cambiarlos.
+- El formulario de contacto está conectado a FormSubmit y enviará los mensajes al correo configurado.
+- Si quieres agregar teléfono, correo o redes sociales, reemplaza el texto indicado
+  en contacto.html por tus datos reales.
+
+
+ACTIVAR EL FORMULARIO DE CONTACTO:
+1. Publica la página en internet (por ejemplo, GitHub Pages) o ábrela mediante un servidor local.
+2. Envía un primer mensaje de prueba desde la página.
+3. FormSubmit enviará un correo de verificación a la dirección configurada.
+4. Abre ese correo y confirma la activación. Después de confirmarlo, los mensajes podrán llegar a esa bandeja.
+5. Revisa también la carpeta de spam si no aparece el correo de verificación.
+
+IMPORTANTE: la dirección receptora está escrita en el código del formulario y puede ser visible para quien inspeccione la página. Usa esa dirección solo si tienes autorización para recibir mensajes ahí.
